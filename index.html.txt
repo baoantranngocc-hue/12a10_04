@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thế Giới Nước Giải Khát</title>
+<style>
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+font-family: Arial, sans-serif;
+}
+
+body {
+background-color: #fefefe;
+color: #333;
+}
+
+header {
+background-color: #ff6f61;
+color: white;
+padding: 20px;
+text-align: center;
+}
+
+nav {
+display: flex;
+justify-content: center;
+background-color: #ff8a75;
+}
+
+nav a {
+color: white;
+padding: 14px 20px;
+text-decoration: none;
+font-weight: bold;
+}
+
+nav a:hover {
+background-color: #ff6f61;
+}
+
+.banner {
+background-image: url('https://images.unsplash.com/photo-1602076329442-31350d07c85d?auto=format&fit=crop&w=1350&q=80');
+background-size: cover;
+background-position: center;
+height: 300px;
+display: flex;
+align-items: center;
+justify-content: center;
+color: white;
+font-size: 2em;
+font-weight: bold;
+text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.products {
+display: grid;
+grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+gap: 20px;
+padding: 40px;
+}
+
+.product-card {
+border: 1px solid #ddd;
+border-radius: 10px;
+overflow: hidden;
+text-align: center;
+box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+transition: transform 0.2s;
+background-color: white;
+}
+
+.product-card:hover {
+transform: translateY(-5px);
+}
+
+.product-card img {
+width: 100%;
+height: 200px;
+object-fit: cover;
+}
+
+.product-card h3 {
+margin: 10px 0;
+}
+
+.product-card p {
+margin: 0 10px 10px 10px;
+}
+
+.product-card button {
+background-color: #ff6f61;
+color: white;
+border: none;
+padding: 10px 20px;
+margin-bottom: 10px;
+cursor: pointer;
+border-radius: 5px;
+font-weight: bold;
+}
+
+.product-card button:hover {
+background-color: #ff8a75;
+}
+
+.order-form {
+padding: 40px;
+background-color: #f4f4f4;
+}
+
+.order-form h2 {
+text-align: center;
+margin-bottom: 20px;
+}
+
+.order-form form {
+max-width: 500px;
+margin: 0 auto;
+display: flex;
+flex-direction: column;
+}
+
+.order-form input, .order-form select, .order-form textarea {
+padding: 10px;
+margin-bottom: 15px;
+border-radius: 5px;
+border: 1px solid #ccc;
+}
+
+.order-form button {
+background-color: #ff6f61;
+color: white;
+border: none;
+padding: 12px;
+font-weight: bold;
+cursor: pointer;
+border-radius: 5px;
+}
+
+.order-form button:hover {
+background-color: #ff8a75;
+}
+
+footer {
+text-align: center;
+padding: 20px;
+background-color: #ff6f61;
+color: white;
+margin-top: 40px;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+<h1>Thế Giới Nước Giải Khát</h1>
+</header>
+
+<nav>
+<a href="#products">Sản Phẩm</a>
+<a href="#order">Đặt Hàng</a>
+<a href="#contact">Liên Hệ</a>
+</nav>
+
+<div class="banner">
+Thưởng Thức Nước Giải Khát Tươi Mát!
+</div>
+
+<section class="products" id="products">
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1610484821829-3a45f0f07b7c?auto=format&fit=crop&w=800&q=80" alt="Nước cam">
+<h3>Nước Cam Tươi</h3>
+<p>Giá: 25.000 VNĐ</p>
+<button>Đặt Mua</button>
+</div>
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1583267749768-9e8568c45d41?auto=format&fit=crop&w=800&q=80" alt="Nước ép táo">
+<h3>Nước Ép Táo</h3>
+<p>Giá: 30.000 VNĐ</p>
+<button>Đặt Mua</button>
+</div>
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=800&q=80" alt="Trà xanh">
+<h3>Trà Xanh</h3>
+<p>Giá: 20.000 VNĐ</p>
+<button>Đặt Mua</button>
+</div>
+</section>
+
+<section class="order-form" id="order">
+<h2>Đặt Hàng Ngay</h2>
+<form onsubmit="submitOrder(event)">
+<input type="text" placeholder="Họ và tên" required>
+<input type="tel" placeholder="Số điện thoại" required>
+<input type="text" placeholder="Địa chỉ giao hàng" required>
+<select required>
+<option value="">Chọn sản phẩm</option>
+<option value="cam">Nước Cam Tươi</option>
+<option value="tao">Nước Ép Táo</option>
+<option value="tra">Trà Xanh</option>
+</select>
+<input type="number" placeholder="Số lượng" required>
+<textarea placeholder="Ghi chú" rows="3"></textarea>
+<button type="submit">Đặt Hàng</button>
+</form>
+</section>
+
+<footer id="contact">
+<p>Liên hệ: 0909 123 456 | Email: info@nuocgiaikhat.vn</p>
+<p>© 2025 Thế Giới Nước Giải Khát</p>
+</footer>
+
+<script>
+function submitOrder(event) {
+event.preventDefault();
+alert('Cảm ơn bạn! Đơn hàng của bạn đã được ghi nhận.');
+event.target.reset();
+}
+</script>
+
+</body>
+</html>
